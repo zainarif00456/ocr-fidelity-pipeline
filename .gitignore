@@ -1,0 +1,42 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environments
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Test cache
+.pytest_cache/
+.coverage
+.coverage.*
+
+# mypy
+.mypy_cache/
+.dmypy.json
+dmypy.json
+
+# Generated output (not part of submission)
+output/
+
+# Secrets / large binaries — see .env.example for template
+# docs/ is intentionally NOT ignored: docs/Testing.pdf is the OCR input
+# data/ is intentionally NOT ignored: data/samples.json is the eval input
+# prompts/ is intentionally NOT ignored: loaded at runtime by classifier.py

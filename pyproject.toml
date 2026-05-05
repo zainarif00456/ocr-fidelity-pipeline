@@ -1,0 +1,54 @@
+[tool.poetry]
+name = "agencies-company-task"
+version = "0.1.0"
+description = "GenAI Engineer Assessment - OCR and Agentic NLP Pipeline"
+authors = ["Hunter <hunter@example.com>"]
+readme = "README.md"
+packages = [
+    {include = "section1"},
+    {include = "section2"},
+    {include = "section4"},
+    {include = "utils"},
+]
+
+[tool.poetry.dependencies]
+python = "^3.11"
+opencv-python = "^4.8.0"
+spacy = "^3.7.0"
+jiwer = "^3.0.0"
+anthropic = "^0.40.0"
+openai = "^1.13.0"
+tenacity = "^8.2.0"
+python-dotenv = "^1.0.0"
+pydantic = "^2.5.0"
+numpy = "^1.24.0"
+pillow = "^10.0.0"
+pdfplumber = "^0.10.0"
+pdf2image = "^1.16.0"
+pymupdf = "^1.23.0"
+pytesseract = "^0.3.13"
+
+[tool.poetry.dev-dependencies]
+pytest = "^7.4.0"
+pytest-asyncio = "^0.21.0"
+pytest-cov = "^4.1.0"
+black = "^23.12.0"
+isort = "^5.13.0"
+flake8 = "^6.1.0"
+
+[build-system]
+requires = ["poetry-core>=1.0.0"]
+build-backend = "poetry.core.masonry.api"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+python_files = "test_*.py"
+asyncio_mode = "auto"
+
+[tool.black]
+line-length = 100
+target-version = ["py311"]
+
+[tool.isort]
+profile = "black"
+line_length = 100

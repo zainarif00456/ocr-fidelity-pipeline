@@ -1,0 +1,27 @@
+[
+  {
+    "sample_id": "handwrite_001",
+    "ground_truth": "The quick brown fox jumps over the lazy dog.",
+    "predicted": "The quick brown fox jumps over the lazy dog."
+  },
+  {
+    "sample_id": "handwrite_002",
+    "ground_truth": "She went to the store and bought milk.",
+    "predicted": "She went to the store abd bought milk."
+  },
+  {
+    "sample_id": "handwrite_003",
+    "ground_truth": "When he arrived, the meeting had already started.",
+    "predicted": "When he arived, the meeting had already started."
+  },
+  {
+    "sample_id": "handwrite_004",
+    "ground_truth": "Because she was tired, she decided to rest.",
+    "predicted": "Becuase she was tired, she decided to rest."
+  },
+  {
+    "sample_id": "handwrite_005",
+    "ground_truth": "The book that I read yesterday was excellent.",
+    "predicted": "The book that I read yesterday wus excellent."
+  }
+]
